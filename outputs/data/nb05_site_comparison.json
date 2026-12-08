@@ -1,0 +1,66 @@
+[
+  {
+    "site": "Horns Rev",
+    "kind": "offshore",
+    "capacity_factor": 0.44690999908408274,
+    "rmse_observed": 0.0627163511292087,
+    "rmse_forecast": 0.19196208220841451,
+    "error_ratio": 3.06079800167157
+  },
+  {
+    "site": "Anholt",
+    "kind": "offshore",
+    "capacity_factor": 0.411141247135833,
+    "rmse_observed": 0.04190117049728142,
+    "rmse_forecast": 0.17271016398804953,
+    "error_ratio": 4.121845808561723
+  },
+  {
+    "site": "Kriegers Flak",
+    "kind": "offshore",
+    "capacity_factor": 0.406534434670014,
+    "rmse_observed": 0.059625817290454436,
+    "rmse_forecast": 0.17871694506846797,
+    "error_ratio": 2.9973080989043144
+  },
+  {
+    "site": "K\u00f8benhavn",
+    "kind": "city",
+    "capacity_factor": 0.28667430941177485,
+    "rmse_observed": 0.0260239853370497,
+    "rmse_forecast": 0.13969947366530142,
+    "error_ratio": 5.368104533413441
+  },
+  {
+    "site": "Aarhus",
+    "kind": "city",
+    "capacity_factor": 0.26537836876294935,
+    "rmse_observed": 0.02379591811741064,
+    "rmse_forecast": 0.13100466277416803,
+    "error_ratio": 5.50534180390865
+  },
+  {
+    "site": "Odense",
+    "kind": "city",
+    "capacity_factor": 0.23740230056226996,
+    "rmse_observed": 0.03010207802885297,
+    "rmse_forecast": 0.11411400926559682,
+    "error_ratio": 3.7909013841575345
+  },
+  {
+    "site": "Aalborg",
+    "kind": "city",
+    "capacity_factor": 0.21780750705798724,
+    "rmse_observed": 0.033474778885272824,
+    "rmse_forecast": 0.12438560655395796,
+    "error_ratio": 3.715800692224474
+  },
+  {
+    "site": "Esbjerg",
+    "kind": "city",
+    "capacity_factor": 0.2805545910074099,
+    "rmse_observed": 0.027740234881090606,
+    "rmse_forecast": 0.1365727083009172,
+    "error_ratio": 4.923271518296094
+  }
+]

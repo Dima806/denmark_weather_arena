@@ -1,0 +1,7 @@
+{
+  "rmse_observed": 0.0627163511292087,
+  "rmse_forecast": 0.19196208220841451,
+  "rmse_forecast_component": 0.18013462673462147,
+  "error_ratio": 3.06079800167157,
+  "identity_max_abs_error": 6.938893903907228e-18
+}

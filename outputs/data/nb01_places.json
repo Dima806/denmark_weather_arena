@@ -1,0 +1,93 @@
+[
+  {
+    "key": "hovedstaden",
+    "name": "Hovedstaden (Capital Region)",
+    "kind": "region",
+    "lat": 55.676,
+    "lon": 12.568
+  },
+  {
+    "key": "sjaelland",
+    "name": "Sj\u00e6lland (Zealand)",
+    "kind": "region",
+    "lat": 55.46,
+    "lon": 11.79
+  },
+  {
+    "key": "syddanmark",
+    "name": "Syddanmark (Southern Denmark)",
+    "kind": "region",
+    "lat": 55.4,
+    "lon": 9.5
+  },
+  {
+    "key": "midtjylland",
+    "name": "Midtjylland (Central Jutland)",
+    "kind": "region",
+    "lat": 56.157,
+    "lon": 10.21
+  },
+  {
+    "key": "nordjylland",
+    "name": "Nordjylland (North Jutland)",
+    "kind": "region",
+    "lat": 57.048,
+    "lon": 9.922
+  },
+  {
+    "key": "copenhagen",
+    "name": "K\u00f8benhavn / Copenhagen",
+    "kind": "city",
+    "lat": 55.676,
+    "lon": 12.568
+  },
+  {
+    "key": "aarhus",
+    "name": "Aarhus / \u00c5rhus",
+    "kind": "city",
+    "lat": 56.157,
+    "lon": 10.21
+  },
+  {
+    "key": "odense",
+    "name": "Odense",
+    "kind": "city",
+    "lat": 55.396,
+    "lon": 10.39
+  },
+  {
+    "key": "aalborg",
+    "name": "Aalborg / \u00c5lborg",
+    "kind": "city",
+    "lat": 57.048,
+    "lon": 9.922
+  },
+  {
+    "key": "esbjerg",
+    "name": "Esbjerg",
+    "kind": "city",
+    "lat": 55.467,
+    "lon": 8.452
+  },
+  {
+    "key": "horns_rev",
+    "name": "Horns Rev (North Sea)",
+    "kind": "offshore",
+    "lat": 55.49,
+    "lon": 7.84
+  },
+  {
+    "key": "anholt",
+    "name": "Anholt (Kattegat)",
+    "kind": "offshore",
+    "lat": 56.6,
+    "lon": 11.21
+  },
+  {
+    "key": "kriegers_flak",
+    "name": "Kriegers Flak (Baltic Sea)",
+    "kind": "offshore",
+    "lat": 55.0,
+    "lon": 13.03
+  }
+]

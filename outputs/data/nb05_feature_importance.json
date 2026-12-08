@@ -1,0 +1,46 @@
+[
+  {
+    "feature": "wind_speed_100m",
+    "importance": 1.8804372087212955
+  },
+  {
+    "feature": "surface_pressure",
+    "importance": 0.0033088839490229005
+  },
+  {
+    "feature": "doy_sin",
+    "importance": 0.002387605888111599
+  },
+  {
+    "feature": "doy_cos",
+    "importance": 0.002173506916199275
+  },
+  {
+    "feature": "temperature_2m",
+    "importance": 0.0014233479874739552
+  },
+  {
+    "feature": "shortwave_radiation",
+    "importance": 0.0013215082250134236
+  },
+  {
+    "feature": "wind_dir_cos",
+    "importance": 0.0011091943857619024
+  },
+  {
+    "feature": "hour_sin",
+    "importance": -4.647169758981162e-06
+  },
+  {
+    "feature": "cloud_cover",
+    "importance": -0.0002470982212356143
+  },
+  {
+    "feature": "wind_dir_sin",
+    "importance": -0.0005142650297499662
+  },
+  {
+    "feature": "hour_cos",
+    "importance": -0.0017540543658529084
+  }
+]

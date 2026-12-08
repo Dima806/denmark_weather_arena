@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.llm/
+.agents/
+agent/
+.claude/skills/
+
+# Regenerable weather cache — pulled from the keyless API on first run.
+# Offline tests use data/fixtures/ (committed); CI never touches the network.
+data/cache/

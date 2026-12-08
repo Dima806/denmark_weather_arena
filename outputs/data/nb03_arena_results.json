@@ -1,0 +1,37 @@
+[
+  {
+    "model": "persistence",
+    "rmse": 0.43532675075829813,
+    "mae": 0.3159657301395448,
+    "skill_vs_persistence": 0.0,
+    "skill_vs_climatology": -0.1696409859283894
+  },
+  {
+    "model": "climatology",
+    "rmse": 0.3721883518067404,
+    "mae": 0.328861299989941,
+    "skill_vs_persistence": 0.14503680015431297,
+    "skill_vs_climatology": 0.0
+  },
+  {
+    "model": "linear",
+    "rmse": 0.0601138001043719,
+    "mae": 0.02990706630312267,
+    "skill_vs_persistence": 0.8619110817342162,
+    "skill_vs_climatology": 0.8384855414938237
+  },
+  {
+    "model": "gradient boosting",
+    "rmse": 0.07328174826210605,
+    "mae": 0.0224413019981282,
+    "skill_vs_persistence": 0.831662657683094,
+    "skill_vs_climatology": 0.8031057449638893
+  },
+  {
+    "model": "xgboost",
+    "rmse": 0.07715588688751017,
+    "mae": 0.02729419403695977,
+    "skill_vs_persistence": 0.8227632766580232,
+    "skill_vs_climatology": 0.7926966641675731
+  }
+]

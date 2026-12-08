@@ -1,0 +1,69 @@
+# denmark_weather_arena — single source of truth for places, curve params,
+# horizons, seeds and cache paths. Loaded by src/config.py (pydantic).
+
+seed: 20240501
+
+paths:
+  cache_dir: data/cache
+  fixtures_dir: data/fixtures
+  figures_dir: outputs/figures
+  data_dir: outputs/data
+
+sites:
+  # the subset pulled from the live archive and cached for modelling
+  modelling: [horns_rev, anholt, kriegers_flak, copenhagen, aarhus, odense, aalborg, esbjerg]
+  flagship: horns_rev
+  regions: [hovedstaden, sjaelland, syddanmark, midtjylland, nordjylland]
+
+archive:
+  start_date: "2021-01-01"
+  end_date: "2023-12-31"
+  timezone: UTC
+  hourly:
+    - wind_speed_10m
+    - wind_speed_100m
+    - wind_direction_100m
+    - temperature_2m
+    - cloud_cover
+    - shortwave_radiation
+    - surface_pressure
+
+# The PLANTED turbine power curve (normalised capacity in per-unit, [0, 1]).
+power_curve:
+  cut_in_speed: 3.0      # m/s — below this a turbine makes nothing
+  rated_speed: 13.0      # m/s — output reaches full capacity here
+  cut_out_speed: 25.0    # m/s — above this the turbine shuts off
+  rated_capacity: 1.0    # per-unit
+
+# Real wind -> synthetic generation: add noise and the odd outage (seeded).
+generate:
+  noise_sd: 0.02         # per-unit output noise
+  outage_rate: 0.005     # fraction of hours forced to zero (outage)
+  seed: 7
+
+# A secondary PLANTED weather -> electricity-demand model (MW).
+demand:
+  base_mw: 3500.0
+  hdd_base_c: 17.0
+  cdd_base_c: 22.0
+  hdd_coef_mw_per_degc: 95.0
+  cdd_coef_mw_per_degc: 140.0
+  daylight_coef_mw_per_hour: -70.0
+  noise_sd_mw: 120.0
+
+# Transparent, calibrated forecast-error model: an UNBIASED forecast = observed weather
+# plus temporally-correlated error whose spread grows with lead time and saturates at the
+# climatological spread (far out, the forecast is no better than climatology).
+# Reproducible and illustrative, by design.
+forecast:
+  tau_hours: 45.0        # error-growth e-folding time (hours)
+  noise_frac: 1.0        # saturation: far-out error std as a fraction of climatological spread
+  ar_rho: 0.9            # temporal correlation of the forecast-error process
+  max_horizon_hours: 384 # 16 days
+  seed: 99
+
+# Lead times for the horizon sweep (1 hour … 16 days).
+horizons_hours: [1, 3, 6, 12, 24, 48, 72, 120, 168, 240, 384]
+
+split:
+  test_frac: 0.25

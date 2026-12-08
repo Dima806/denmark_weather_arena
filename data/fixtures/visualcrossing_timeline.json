@@ -1,0 +1,12 @@
+{
+  "days": [
+    {
+      "datetime": "2023-01-01",
+      "hours": [
+        {"datetime": "00:00:00", "temp": 2.1, "windspeed": 26.0, "winddir": 250, "cloudcover": 90, "solarradiation": 0, "pressure": 1008.2},
+        {"datetime": "01:00:00", "temp": 2.0, "windspeed": 28.1, "winddir": 255, "cloudcover": 85, "solarradiation": 0, "pressure": 1008.0},
+        {"datetime": "02:00:00", "temp": 1.8, "windspeed": 27.4, "winddir": 248, "cloudcover": 100, "solarradiation": 0, "pressure": 1007.6}
+      ]
+    }
+  ]
+}
